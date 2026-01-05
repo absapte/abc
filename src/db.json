@@ -1,0 +1,120 @@
+{
+  "users": [
+    {
+      "id": "cd06",
+      "name": "Amey",
+      "email": "A@gmail.com",
+      "password": "12345"
+    },
+    {
+      "id": "6caa",
+      "name": "B",
+      "email": "B@gmail.com",
+      "password": "12345"
+    },
+    {
+      "id": "f096",
+      "name": "SSSS",
+      "email": "S@gmail.com",
+      "password": "12345"
+    },
+    {
+      "id": "fdb8",
+      "name": "Akshay",
+      "email": "akshay@gmail.com",
+      "password": "1234"
+    },
+    {
+      "id": "610a",
+      "name": "Akshay",
+      "email": "akshay1@gmail.com",
+      "password": "1234567"
+    }
+  ],
+  "enrollments": [
+    {
+      "id": "1766401376955",
+      "userId": "cd06",
+      "userName": "Amey",
+      "courseTitle": "Web Accessibility & Standards",
+      "price": 179,
+      "note": ""
+    },
+    {
+      "id": "1766401810201",
+      "userId": "cd06",
+      "userName": "Amey",
+      "courseTitle": "Digital Marketing Fundamentals",
+      "price": 199,
+      "note": ""
+    },
+    {
+      "id": "6c14",
+      "userId": "cd06",
+      "userName": "Amey",
+      "courseTitle": "Digital Marketing Fundamentals",
+      "level": "Beginner",
+      "price": 199,
+      "note": "",
+      "date": "2025-12-22"
+    },
+    {
+      "id": "1567",
+      "userId": "cd06",
+      "userName": "Amey",
+      "courseTitle": "Digital Marketing Fundamentals",
+      "level": "Beginner",
+      "price": 199,
+      "note": "",
+      "date": "2025-12-22"
+    },
+    {
+      "id": "e79d",
+      "userId": "cd06",
+      "userName": "Amey",
+      "courseTitle": "Content Marketing & Blogging",
+      "level": "Beginner",
+      "price": 159,
+      "note": "",
+      "date": "2025-12-22"
+    },
+    {
+      "id": "22d8",
+      "userId": "cd06",
+      "userName": "Amey",
+      "courseTitle": "Content Marketing & Blogging",
+      "level": "Beginner",
+      "price": 159,
+      "date": "2025-12-22"
+    },
+    {
+      "id": "d0f1",
+      "userId": "cd06",
+      "userName": "Amey",
+      "courseTitle": "Digital Marketing Fundamentals",
+      "level": "Beginner",
+      "price": 199,
+      "date": "2025-12-22"
+    },
+    {
+      "id": "2033",
+      "userId": "fdb8",
+      "userName": "Akshay",
+      "courseTitle": "SEO Mastery Course",
+      "level": "Intermediate",
+      "price": 249,
+      "date": "2025-12-22",
+      "note": ""
+    },
+    {
+      "id": "563b",
+      "userId": "610a",
+      "userName": "Akshay",
+      "courseTitle": "HTML & CSS Crash Course",
+      "level": "Beginner",
+      "price": 199,
+      "date": "2025-12-28",
+      "note": ""
+    }
+  ]
+}
