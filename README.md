@@ -44,10 +44,10 @@ learning-management-system/
 │   ├── pages/             # Page-level components
 │   ├── App.js             # Root component
 │   ├── index.js           # Entry point
-│   └── styles/            # Tailwind/Bootstrap custom styles
+│   └── styles/            # Bootstrap custom styles
 ├── package.json
 ├── README.md
-└── vite.config.js     # Tailwind configuration
+└── vite.config.js 
 ```
 
 ---
